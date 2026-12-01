@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Escritório Aurora – Planta Baixa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <h1>Escritório Aurora</h1>
+    <p>Planta baixa interativa: clique em um cômodo para ver o que há dentro dele.</p>
+  </header>
+
+  <!-- MENU (customização) -->
+  <nav class="menu">
+    <a href="#recepcao">Recepção</a>
+    <a href="#copa">Copa</a>
+    <a href="#banheiro">Banheiro</a>
+    <a href="#corredor">Corredor</a>
+    <a href="#reunioes">Sala de reuniões</a>
+    <a href="#escritorio">Escritório</a>
+  </nav>
+
+  <main class="conteudo">
+
+    <!-- caixa que guarda a imagem e os botões -->
+    <div class="planta">
+      <img src="planta-baixa.png" width="374" alt="Planta baixa do escritório desenhada no Figma">
+
+      <!-- cada link é uma área clicável sobre a imagem -->
+      <a class="comodo recepcao"   href="#recepcao">Recepção</a>
+      <a class="comodo copa"       href="#copa">Copa</a>
+      <a class="comodo banheiro"   href="#banheiro">Banheiro</a>
+      <a class="comodo corredor"   href="#corredor">Corredor</a>
+      <a class="comodo reunioes"   href="#reunioes">Sala de reuniões</a>
+      <a class="comodo escritorio" href="#escritorio">Escritório</a>
+    </div>
+
+    <!-- informações de cada cômodo (o id é igual ao href do link) -->
+    <section class="painel">
+
+      <p class="dica">👆 Clique em um cômodo da planta para ver as informações.</p>
+
+      <div class="info" id="recepcao">
+        <h2>🛋️ Recepção</h2>
+        <p>É a primeira sala que o visitante vê. Aqui ele é recebido, se identifica e espera ser atendido com conforto.</p>
+        <ul>
+          <li><strong>Móveis:</strong> balcão de atendimento, sofá e cadeira.</li>
+          <li><strong>Portas:</strong> porta de entrada.</li>
+        </ul>
+      </div>
+
+      <div class="info" id="copa">
+        <h2>☕ Copa</h2>
+        <p>Espaço de pausa da equipe, para o café, o almoço e uma conversa rápida entre as tarefas.</p>
+        <ul>
+          <li><strong>Móveis:</strong> mesa com 6 cadeiras.</li>
+          <li><strong>Eletrodomésticos e eletrônicos:</strong> geladeira e micro-ondas.</li>
+          <li><strong>Hidráulica:</strong> pia.</li>
+          <li><strong>Portas:</strong> porta de acesso ao corredor.</li>
+        </ul>
+      </div>
+
+      <div class="info" id="banheiro">
+        <h2>🚻 Banheiro</h2>
+        <p>Banheiro de uso comum para funcionários e visitantes.</p>
+        <ul>
+          <li><strong>Hidráulica:</strong> vaso e pia.</li>
+          <li><strong>Portas:</strong> porta de acesso ao corredor.</li>
+        </ul>
+      </div>
+
+      <div class="info" id="corredor">
+        <h2>🟥 Corredor</h2>
+        <p>Faixa de circulação com carpete que liga todos os cômodos do escritório.</p>
+        <ul>
+          <li><strong>Piso:</strong> carpete vermelho.</li>
+          <li><strong>Portas:</strong> porta lateral e portas para cada cômodo.</li>
+        </ul>
+      </div>
+
+      <div class="info" id="reunioes">
+        <h2>📺 Sala de reuniões</h2>
+        <p>Lugar das reuniões com a equipe e das apresentações para clientes.</p>
+        <ul>
+          <li><strong>Móveis:</strong> mesa de reunião e 6 cadeiras.</li>
+          <li><strong>Eletrodomésticos e eletrônicos:</strong> TV.</li>
+          <li><strong>Portas:</strong> porta de acesso ao corredor.</li>
+        </ul>
+      </div>
+
+      <div class="info" id="escritorio">
+        <h2>💻 Escritório</h2>
+        <p>Onde o trabalho do dia a dia acontece: quatro estações de trabalho lado a lado.</p>
+        <ul>
+          <li><strong>Móveis:</strong> 4 mesas de trabalho, cadeiras e armário.</li>
+          <li><strong>Eletrodomésticos e eletrônicos:</strong> 4 computadores e impressora.</li>
+          <li><strong>Portas:</strong> porta de acesso ao corredor.</li>
+        </ul>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- LEGENDA (as mesmas categorias da planta) -->
+  <section class="legenda">
+    <h3>Categorias de objetos</h3>
+    <ul>
+      <li><span class="cor moveis"></span> Móveis</li>
+      <li><span class="cor eletro"></span> Eletrodomésticos e eletrônicos</li>
+      <li><span class="cor hidraulica"></span> Hidráulica</li>
+      <li><span class="cor portas"></span> Portas</li>
+    </ul>
+  </section>
+
+  <!-- RODAPÉ (customização) -->
+  <footer class="rodape">
+    <p>Escritório Aurora · Planta feita no Figma · Site feito com HTML e CSS</p>
+  </footer>
+
+</body>
+</html>

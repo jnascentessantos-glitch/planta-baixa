@@ -1,0 +1,170 @@
+/* ---------- cores e fonte da página (customização) ---------- */
+:root {
+  --fundo: #e8eef2;
+  --tinta: #1d2b3a;
+  --destaque: #0f7c8a;
+  --papel: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--tinta);
+  background-color: var(--fundo);
+  /* fundo quadriculado, como papel de projeto */
+  background-image:
+    linear-gradient(rgba(15,124,138,.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15,124,138,.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.topo {
+  padding: 28px 24px 8px;
+  text-align: center;
+}
+.topo h1 { margin: 0 0 6px; font-size: 2rem; }
+.topo p  { margin: 0; }
+
+/* ---------- menu ---------- */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+}
+.menu a {
+  padding: 6px 14px;
+  border: 2px solid var(--destaque);
+  border-radius: 999px;
+  color: var(--destaque);
+  text-decoration: none;
+  font-weight: bold;
+  background: var(--papel);
+}
+.menu a:hover,
+.menu a:focus-visible { background: var(--destaque); color: #fff; }
+
+/* ---------- planta + informações lado a lado ---------- */
+.conteudo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 16px 24px 24px;
+}
+
+/* a caixa é a referência para posicionar os links */
+.planta {
+  position: relative;
+  width: 374px;
+  max-width: 100%;
+  background: var(--papel);
+  box-shadow: 0 0 0 2px var(--tinta);
+}
+.planta img { display: block; }
+
+/* aparência dos botões: transparentes, só com borda */
+.comodo {
+  position: absolute;
+  border: 2px solid var(--destaque);
+  color: var(--tinta);
+  font-size: 11px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 2px 4px;
+}
+
+/* ao passar o mouse, o cômodo ganha cor */
+.comodo:hover,
+.comodo:focus-visible {
+  background-color: rgba(255, 214, 0, .45);
+}
+
+/* posição de cada cômodo: valores do Figma
+   (X, Y, W, H de cada retângulo, relativos à imagem da planta) */
+.recepcao   { left: 13px;  top: 41px;  width: 110px; height: 70px; }
+.copa       { left: 123px; top: 41px;  width: 111px; height: 70px; }
+.banheiro   { left: 234px; top: 41px;  width: 120px; height: 70px; }
+.corredor   { left: 13px;  top: 111px; width: 341px; height: 68px; padding-top: 48px; }
+.reunioes   { left: 13px;  top: 179px; width: 165px; height: 70px; padding-top: 50px; }
+.escritorio { left: 178px; top: 179px; width: 176px; height: 70px; padding-top: 50px; }
+
+/* ---------- informações ---------- */
+.painel {
+  width: 360px;
+  max-width: 100%;
+  min-height: 240px;
+}
+
+.dica {
+  margin: 0;
+  padding: 16px;
+  border: 2px dashed var(--destaque);
+  background: var(--papel);
+}
+/* some com a dica quando algum cômodo está aberto */
+.conteudo:has(.info:target) .dica { display: none; }
+
+/* começa escondido */
+.info {
+  display: none;
+  padding: 20px;
+  background: var(--papel);
+  border-left: 8px solid var(--destaque);
+}
+
+/* aparece quando o link do mesmo id é clicado */
+.info:target {
+  display: block;
+}
+
+.info h2 { margin: 0 0 8px; }
+.info ul { padding-left: 20px; }
+.info li { margin-bottom: 6px; }
+
+/* ---------- legenda ---------- */
+.legenda {
+  max-width: 800px;
+  margin: 0 auto 24px;
+  padding: 16px 24px;
+  background: var(--papel);
+  text-align: center;
+}
+.legenda h3 { margin: 0 0 8px; }
+.legenda ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cor {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.moveis     { background: #a33a3a; }
+.eletro     { background: #555555; }
+.hidraulica { background: #3b97c9; }
+.portas     { background: #e0c800; }
+
+/* ---------- rodapé ---------- */
+.rodape {
+  padding: 16px;
+  text-align: center;
+  background: var(--tinta);
+  color: #fff;
+}
+.rodape p { margin: 0; }
+
+@media (max-width: 420px) {
+  .topo h1 { font-size: 1.5rem; }
+}
